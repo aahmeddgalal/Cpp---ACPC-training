@@ -2,6 +2,13 @@
 
 using namespace std;
 
+// function
+void passingArrayToFuncstions(int arr[], int n) {
+  for (int i = 0; i < n; i++) {
+    cout << arr[i] << " ";
+  }
+}
+
 int main() {
   int arr[4] = {1, 2, 3, 4};
 
@@ -46,4 +53,8 @@ int main() {
   }
 
   cout << (isFound ? "Found" : "Not Found") << endl;
+
+
+  // passing Arrays to function
+  passingArrayToFuncstions(Nums, size(Nums));
 }
