@@ -16,5 +16,34 @@ int main() {
   for (int x : arr) {
     cout << x << " ";
   }
+  cout << endl;
 
+  // GET THE MAX NUM OF AN ARRAY
+  int myNums[] = {1, 34, 76, 21, 65};
+
+  int max = myNums[0];
+  for (int i = 0; i < size(myNums); i++) {
+    if (myNums[i] > max)
+    {
+      /* code */
+      max = myNums[i];
+    }
+  }
+
+  cout << max << endl;
+
+  // SEARCH FOR NUM IN AN ARRAY
+
+  int Nums[] = {1, 3, 6, 90, 4};
+  int target = 8;
+  bool isFound = false;
+
+  for (int i = 0; i < size(Nums); i++) {
+    if (Nums[i] == target) {
+      isFound = true;
+      break;
+    }
+  }
+
+  cout << (isFound ? "Found" : "Not Found") << endl;
 }
