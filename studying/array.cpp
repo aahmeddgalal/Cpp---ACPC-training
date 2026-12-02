@@ -32,7 +32,7 @@ int main() {
 
   cout << max << endl;
 
-  // SEARCH FOR NUM IN AN ARRAY
+  // SEARCH FOR NUM IN AN ARRAY // Linear search ==> O(n)
 
   int Nums[] = {1, 3, 6, 90, 4};
   int target = 8;
