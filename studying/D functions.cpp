@@ -33,6 +33,10 @@ double func(double x, double y, double z)
   return x + y + z;
 }
 
+
+
+
+
 int main() {
   // int value = 10;
   // changeValue(value);
@@ -47,6 +51,14 @@ int main() {
   string greet = "hello";
   changeString(greet);
   cout << greet;
+
+  // Lambda function
+  // [capture] (parameters) { code };
+  auto add = [](int x, int y) {
+    return x + y;
+  };
+  cout << add(7,8);
+
 
   return 0;
 }
