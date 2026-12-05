@@ -14,6 +14,10 @@ void swapNums(int &x, int &y) {
   y = z;
 }
 
+void changeString(string &str) { // we need ref for changing the value not just coping it
+  str += " world";
+}
+
 int main() {
   // int value = 10;
   // changeValue(value);
@@ -24,5 +28,10 @@ int main() {
   cout << "BEFORE" << "\n" << first << second << "\n";
   swapNums(first, second);
   cout << "AFTER" << "\n" << first << second << "\n";
+
+  string greet = "hello";
+  changeString(greet);
+  cout << greet;
+
   return 0;
 }
