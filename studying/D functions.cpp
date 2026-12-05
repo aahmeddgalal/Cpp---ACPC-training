@@ -18,6 +18,21 @@ void changeString(string &str) { // we need ref for changing the value not just 
   str += " world";
 }
 
+// Function overloading 
+int func(int x, int y) {
+  return x + y;
+}
+
+double func(double x, double y)
+{
+  return x + y;
+}
+
+double func(double x, double y, double z)
+{
+  return x + y + z;
+}
+
 int main() {
   // int value = 10;
   // changeValue(value);
