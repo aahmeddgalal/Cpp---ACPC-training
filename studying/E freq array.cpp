@@ -4,6 +4,7 @@ using namespace std;
 int main() {
   int array[6] = {1, 2, 1, 0, 3, 3};
   int freq[4] = {};
+  
   for (int i = 0; i < size(array); i++) {
     freq[array[i]]++;
   }
