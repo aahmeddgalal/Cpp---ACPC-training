@@ -1,0 +1,15 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+  int array[8] = {-1, 2, 4, -3, 5, 2, -5, 2};
+  int n = 8;
+
+  int best = 0, sum = 0;
+  for (int a = 0; a < n; a++) {
+    sum = max(array[a], sum + array[a]);
+    best = max(best, sum);
+  }
+  cout << best << "\n";
+}
