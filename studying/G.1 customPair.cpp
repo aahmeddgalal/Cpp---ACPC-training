@@ -1,10 +1,16 @@
 #include <bits/stdc++.h>
 using namespace std;
 // we want to order pairs according to the second value of the pair from s -> l
-
+// one condition
 bool comp(pair<int, int> a, pair<int, int> b) {
   return a.second < b.second;
   // return a.first < b.first; This is the old way
+}
+
+// more than one condition
+bool comp2(pair<int, string> a, pair<int, string> b) {
+  if (a.first != b.first) return a.first > b.first;
+  return a.second > b.second;
 }
 
 int main() {
