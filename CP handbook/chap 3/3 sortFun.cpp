@@ -24,5 +24,12 @@ int main() {
   vp.push_back({2, 4});
 
   sort(vp.begin(), vp.end());
-  
+
+  // sorting tuples is similar, primarily by the first, secondarily by the second etc
+  vector<tuple<int, int, int>> vt;
+  vt.push_back({1, 2, 4});
+  vt.push_back({4, 6, 2});
+  vt.push_back({1, 5, 7});
+
+  sort(vt.begin(), vt.end());
 }
