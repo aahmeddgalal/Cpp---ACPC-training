@@ -16,4 +16,13 @@ int main() {
   string s = "monkey";
   sort(s.begin(), s.end()); // ekmnoy
   
+  // sorting pairs depends primarily on their first element (first) but if it's equal depends on the second
+
+  vector <pair<int, int>> vp;
+  vp.push_back({1, 5});
+  vp.push_back({2, 7});
+  vp.push_back({2, 4});
+
+  sort(vp.begin(), vp.end());
+  
 }
