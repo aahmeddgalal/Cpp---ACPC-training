@@ -8,12 +8,21 @@ int main() {
     int n;
     cin >> n;
     vector<int> v;
-    for (int i = 0; i > n; i++) {
-      int k;
-      cin >> k;
-      v.push_back(k);
+    for (int i = 0; i < n; i++) {
+      int l;
+      cin >> l;
+      v.push_back(l);
     }
-    
 
-    return 0;
-}
+    for (int i = 0; i < n; i++) {
+      for (int j = 0; j < n; j++) {
+        for (int k = 0; k < n; k++) {
+          if (i != j && i != k && j != k && v[i] == v[j] + v[k]){
+            cout << i + 1 << " " << j + 1 << " " << k + 1;
+            return 0;
+          }
+        }
+      }
+    }
+    cout << -1;
+  }
