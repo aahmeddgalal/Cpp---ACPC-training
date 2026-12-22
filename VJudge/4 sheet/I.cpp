@@ -16,7 +16,7 @@ int main() {
         if (i % 3 != 0 && i % 10 != 3) {
           count ++;
         }
-
+        
         if (count == k) {
           cout << i << "\n";
           break;
