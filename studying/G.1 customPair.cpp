@@ -22,6 +22,8 @@ int main() {
         {3, 2},
         {2, 8},
         {4, 1}};
+
+    sort(v.begin(), v.end(), comp);
     
 
     return 0;
